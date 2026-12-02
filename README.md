@@ -17,10 +17,6 @@ A Flutter app that calculates the five daily prayer times on the device for citi
 - Hanafi (default) or standard Asr
 - Choices are remembered; light and dark theme follow the system
 
-## Screenshots
-
-Screenshots will be added from a device build.
-
 ## Accuracy
 
 Times are computed with the standard astronomical method used by PrayTimes and most prayer apps: the sun's declination and the equation of time come from the Julian date, and each prayer is the moment the sun reaches a set angle below the horizon (for example 18° for Fajr and Isha with the Karachi method), or, for Asr, when a shadow reaches one or two times an object's length.
