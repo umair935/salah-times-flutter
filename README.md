@@ -2,6 +2,8 @@
 
 A Flutter app that calculates the five daily prayer times on the device for cities across Pakistan, with a countdown to the next prayer and the Qibla direction. No internet connection or location permission is needed.
 
+**Live demo:** [umair935.github.io/salah-times-flutter/](https://umair935.github.io/salah-times-flutter/)
+
 [![Flutter CI](https://github.com/umair935/salah-times-flutter/actions/workflows/flutter.yml/badge.svg)](https://github.com/umair935/salah-times-flutter/actions/workflows/flutter.yml)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3-0175C2?style=flat&logo=dart&logoColor=white)

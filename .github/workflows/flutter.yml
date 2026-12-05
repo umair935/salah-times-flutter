@@ -58,6 +58,10 @@ jobs:
           channel: stable
           cache: true
       - run: flutter create . --platforms=web --project-name salah_times
+      - name: Set page title and description
+        run: |
+          sed -i 's|<title>.*</title>|<title>Salah Times</title>|; s|A new Flutter project.|Offline prayer times and Qibla direction for Pakistani cities.|' web/index.html
+          sed -i 's|"name": "salah_times"|"name": "Salah Times"|; s|"short_name": "salah_times"|"short_name": "Salah Times"|; s|A new Flutter project.|Offline prayer times and Qibla direction for Pakistani cities.|' web/manifest.json
       - run: flutter build web --release --base-href /salah-times-flutter/
       - uses: peaceiris/actions-gh-pages@v4
         with:
