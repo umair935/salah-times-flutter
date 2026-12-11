@@ -9,6 +9,17 @@ A Flutter app that calculates the five daily prayer times on the device for citi
 ![Dart](https://img.shields.io/badge/Dart-3-0175C2?style=flat&logo=dart&logoColor=white)
 ![Offline](https://img.shields.io/badge/works-offline-0E7C66?style=flat)
 
+<p align="center"><img src="docs/images/poster.jpg" alt="Salah Times overview" width="460"></p>
+
+## Screenshots
+
+<p>
+  <img src="docs/images/01-today-s-prayers-at-a-glance.jpg" alt="Today's prayers at a glance" width="49%">
+  <img src="docs/images/02-22-cities-across-pakistan.jpg" alt="22 cities across Pakistan" width="49%">
+  <img src="docs/images/03-any-day-any-city.jpg" alt="Any day, any city" width="49%">
+  <img src="docs/images/04-the-method-most-of-pakistan-follows.jpg" alt="The method most of Pakistan follows" width="49%">
+</p>
+
 ## Features
 
 - Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for 22 Pakistani cities, searchable by city or province
